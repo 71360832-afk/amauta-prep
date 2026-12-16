@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "pregunta": "1. Si 3x + 7 = 22, ¿cuál es el valor de 2x - 1?",
+    "opciones": ["7", "9", "11", "5"],
+    "correcta": 1
+  },
+  {
+    "id": 2,
+    "pregunta": "2. Elige el sinónimo más adecuado para la palabra DILIGENTE:",
+    "opciones": ["Descuidado", "Cuidadoso", "Lento", "Indiferente"],
+    "correcta": 1
+  },
+  {
+    "id": 3,
+    "pregunta": "3. Un móvil recorre 180 km en 3 horas con velocidad constante. ¿Cuál es su rapidez?",
+    "opciones": ["45 km/h", "50 km/h", "60 km/h", "90 km/h"],
+    "correcta": 2
+  },
+  {
+    "id": 4,
+    "pregunta": "4. ¿Cuál es la unidad básica estructural y funcional de todo ser vivo?",
+    "opciones": ["El tejido", "La célula", "El órgano", "El átomo"],
+    "correcta": 1
+  },
+  {
+    "id": 5,
+    "pregunta": "5. Completa la serie numérica: 2, 6, 12, 20, 30, ...",
+    "opciones": ["38", "40", "42", "44"],
+    "correcta": 2
+  }
+]
