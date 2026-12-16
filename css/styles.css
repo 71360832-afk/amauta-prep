@@ -1,0 +1,190 @@
+/* =========================================================
+   ESTILOS GENERALES - ACADEMIA AMAUTA PREP (TRUJILLO)
+   Cumple R04, R05, R06, R07 y contraste WCAG >= 4.5:1
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap');
+
+:root {
+  /* Paleta oficial Academia Amauta Prep */
+  --color-primario: #1E3A8A;      /* Azul amauta */
+  --color-accion: #C2540A;        /* Naranja saber (botones) */
+  --color-acento: #F5C518;        /* Amarillo (solo decorativo) */
+  --color-fondo: #F4F7FC;         /* Blanco azulado */
+  --color-texto: #14213D;         /* Azul tinta */
+  --color-blanco: #FFFFFF;
+  --color-borde: #D1D9E6;
+
+  /* Tipografías oficiales */
+  --fuente-titulos: 'Poppins', sans-serif;
+  --fuente-texto: 'Source Sans 3', sans-serif;
+}
+
+/* Reset básico y Mobile-First (base desde 320px) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente-texto);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  min-width: 320px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--fuente-titulos);
+  color: var(--color-primario);
+  line-height: 1.25;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Botones de acción con alto contraste */
+.btn-amauta {
+  background-color: var(--color-accion);
+  color: var(--color-blanco);
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-amauta:hover,
+.btn-amauta:focus {
+  opacity: 0.92;
+  color: var(--color-blanco);
+  transform: translateY(-2px);
+}
+
+/* Hero Banner estilo maqueta de referencia */
+.hero-amauta {
+  background: linear-gradient(135deg, var(--color-primario) 65%, #3b2d5e 100%);
+  color: var(--color-blanco);
+  padding: 3.5rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-amauta h1 {
+  color: var(--color-blanco);
+}
+
+.badge-amarillo {
+  background-color: var(--color-acento);
+  color: var(--color-texto);
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+/* Navegación y Pie de página con Flexbox (R05) */
+.navbar-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: var(--color-blanco);
+  border-bottom: 3px solid var(--color-acento);
+}
+
+.footer-amauta {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}
+
+.footer-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Tarjetas con Flexbox */
+.card-amauta {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-top: 5px solid var(--color-acento);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(20, 33, 61, 0.06);
+}
+
+/* Catálogo y Galería con CSS Grid (R06) */
+.grid-catalogo,
+.grid-galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Estilos de validación accesible (R09) */
+.mensaje-error {
+  color: #B91C1C;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+/* =========================================================
+   PUNTOS DE QUIEBRE RESPONSIVOS (R07: 320px, 768px, 1024px)
+   ========================================================= */
+
+/* Punto de quiebre 1: Móvil pequeño (320px) */
+@media (min-width: 320px) {
+  .hero-amauta h1 {
+    font-size: 1.85rem;
+  }
+}
+
+/* Punto de quiebre 2: Tablet (768px) */
+@media (min-width: 768px) {
+  .hero-amauta {
+    padding: 4.5rem 2.5rem;
+  }
+  .hero-amauta h1 {
+    font-size: 2.5rem;
+  }
+  .grid-catalogo,
+  .grid-galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-flex {
+    flex-direction: row;
+  }
+}
+
+/* Punto de quiebre 3: Escritorio (1024px) */
+@media (min-width: 1024px) {
+  .hero-amauta h1 {
+    font-size: 3rem;
+  }
+  .grid-catalogo {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid-galeria {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
