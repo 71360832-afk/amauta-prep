@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ciclo Regular Mañana (4 meses)",
+    "categoria": "Ciclos regulares",
+    "turno": "Mañana",
+    "precio": 480,
+    "duracion": "4 meses (Lun a Sáb 7:30 a.m. - 1:00 p.m.)",
+    "descripcion": "Preparación integral para examen de admisión UNT y universidades privadas en Trujillo, con seminarios semanales.",
+    "imagen": "img/ciclo-regular-manana.webp",
+    "alt": "Ilustración de referencia de aula de clases del ciclo regular turno mañana"
+  },
+  {
+    "id": 2,
+    "nombre": "Ciclo Regular Tarde (4 meses)",
+    "categoria": "Ciclos regulares",
+    "turno": "Tarde",
+    "precio": 480,
+    "duracion": "4 meses (Lun a Sáb 3:00 p.m. - 8:00 p.m.)",
+    "descripcion": "Programa completo de ciencias y letras ideal para estudiantes que cursan quinto de secundaria por la mañana.",
+    "imagen": "img/ciclo-regular-tarde.webp",
+    "alt": "Ilustración de referencia de estudiantes en clase durante el turno tarde"
+  },
+  {
+    "id": 3,
+    "nombre": "Ciclo Escolar Sábados",
+    "categoria": "Ciclos regulares",
+    "turno": "Sábados",
+    "precio": 300,
+    "duracion": "4 meses (Sábados 8:00 a.m. - 2:00 p.m.)",
+    "descripcion": "Diseñado para escolares de cuarto y quinto de secundaria que buscan adelantar base preuniversitaria.",
+    "imagen": "img/ciclo-escolar.webp",
+    "alt": "Ilustración de referencia de pizarra con ejercicios para escolares de secundaria"
+  },
+  {
+    "id": 4,
+    "nombre": "Intensivo Verano (2 meses)",
+    "categoria": "Ciclos intensivos",
+    "turno": "Mañana",
+    "precio": 360,
+    "duracion": "2 meses (Lun a Sáb 7:30 a.m. - 1:30 p.m.)",
+    "descripcion": "Entrenamiento acelerado de resolución de problemas tipo examen de admisión durante vacaciones escolares.",
+    "imagen": "img/intensivo-verano.webp",
+    "alt": "Ilustración de referencia de estudio intensivo en biblioteca académica"
+  },
+  {
+    "id": 5,
+    "nombre": "Intensivo de Ingreso (1 mes)",
+    "categoria": "Ciclos intensivos",
+    "turno": "Mañana",
+    "precio": 220,
+    "duracion": "1 mes (Lun a Sáb 8:00 a.m. - 2:00 p.m.)",
+    "descripcion": "Práctica intensiva enfocada en los temas más frecuentes del prospecto de admisión en Trujillo.",
+    "imagen": "img/intensivo-ingreso.webp",
+    "alt": "Ilustración de referencia de práctica de simulacro cronometrado"
+  },
+  {
+    "id": 6,
+    "nombre": "Ciclo Repaso Final",
+    "categoria": "Ciclos intensivos",
+    "turno": "Tarde",
+    "precio": 180,
+    "duracion": "3 semanas (Lun a Sáb 3:30 p.m. - 8:00 p.m.)",
+    "descripcion": "Maratón de bancos de preguntas pasadas y técnicas de gestión del tiempo previas al examen.",
+    "imagen": "img/repaso-final.webp",
+    "alt": "Ilustración de referencia de repaso final con material impreso"
+  },
+  {
+    "id": 7,
+    "nombre": "Matemática Avanzada (Módulo)",
+    "categoria": "Reforzamiento",
+    "turno": "Tarde",
+    "precio": 90,
+    "duracion": "1 mes (Mar y Jue 4:00 p.m. - 6:30 p.m.)",
+    "descripcion": "Taller práctico de álgebra, geometría, trigonometría y razonamiento matemático desde nivel básico a avanzado.",
+    "imagen": "img/modulo-matematica.webp",
+    "alt": "Ilustración de referencia de pizarra con fórmulas de matemática avanzada"
+  },
+  {
+    "id": 8,
+    "nombre": "Razonamiento Verbal (Módulo)",
+    "categoria": "Reforzamiento",
+    "turno": "Tarde",
+    "precio": 90,
+    "duracion": "1 mes (Lun y Mié 4:00 p.m. - 6:30 p.m.)",
+    "descripcion": "Comprensión lectora crítica, analogías, conectores lógicos y análisis textual para exámenes universitarios.",
+    "imagen": "img/modulo-rv.webp",
+    "alt": "Ilustración de referencia de lectura comprensiva en biblioteca"
+  },
+  {
+    "id": 9,
+    "nombre": "Ciencias Integradas (Módulo)",
+    "categoria": "Reforzamiento",
+    "turno": "Sábados",
+    "precio": 110,
+    "duracion": "1 mes (Sábados 3:00 p.m. - 7:00 p.m.)",
+    "descripcion": "Refuerzo en física, química y biología dirigido a postulantes a carreras de ingeniería y ciencias de la salud.",
+    "imagen": "img/modulo-ciencias.webp",
+    "alt": "Ilustración de referencia de clase de física y química preuniversitaria"
+  },
+  {
+    "id": 10,
+    "nombre": "Simulacro General",
+    "categoria": "Simulacros y asesoría",
+    "turno": "Sábados",
+    "precio": 15,
+    "duracion": "3 horas (Sábados 8:30 a.m. - 11:30 a.m.)",
+    "descripcion": "Evaluación presencial tipo examen de admisión con tarjeta óptica y entrega de resultados detallados por área.",
+    "imagen": "img/simulacro-general.webp",
+    "alt": "Ilustración de referencia de examen simulacro en aula supervisada"
+  },
+  {
+    "id": 11,
+    "nombre": "Asesoría Vocacional (Sesión)",
+    "categoria": "Simulacros y asesoría",
+    "turno": "Tarde",
+    "precio": 50,
+    "duracion": "1 sesión individual de 60 minutos",
+    "descripcion": "Evaluación de aptitudes e intereses profesionales para elegir con seguridad tu carrera universitaria.",
+    "imagen": "img/asesoria-vocacional.webp",
+    "alt": "Ilustración de referencia de charla y orientación vocacional individual"
+  },
+  {
+    "id": 12,
+    "nombre": "Tutoría Personalizada (Hora)",
+    "categoria": "Simulacros y asesoría",
+    "turno": "Mañana",
+    "precio": 35,
+    "duracion": "1 hora académica personalizada",
+    "descripcion": "Asesoría uno a uno con un docente especialista para resolver dudas puntuales de cualquier curso.",
+    "imagen": "img/tutoria-personalizada.webp",
+    "alt": "Ilustración de referencia de tutoría personalizada entre docente y alumno"
+  }
+]
